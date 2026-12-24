@@ -1,0 +1,19 @@
+# edtech-ab-cutover
+
+> A stable Rust A/B delivery decision for learner deadlines and educator reporting.
+
+## What this repository proves
+
+User outcome: A typed async delivery decision that keeps a learner bucket stable while a course migration is cut over.
+Use case: edtech-ab-testing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: rust
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `flags.get_value`
+
+Infrai capabilities used: auth.user.get, flags.get_value
+Runnable entry points: see README.md
+Verification sources: README.md local verification
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
